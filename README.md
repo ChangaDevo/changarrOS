@@ -1,67 +1,80 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🚀 Changarrito OS | Sistema de Gestión y Portal de Clientes
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+![Estado: En Desarrollo](https://img.shields.io/badge/Estado-En_Desarrollo-orange)
+![Laravel](https://img.shields.io/badge/Laravel-10%2B-FF2D20?logo=laravel&logoColor=white)
+![TALL Stack](https://img.shields.io/badge/Stack-TALL-38B2AC)
+![Filament](https://img.shields.io/badge/Panel-FilamentPHP-F59E0B)
 
-## About Laravel
+[cite_start]Un sistema ERP ligero y plataforma web centralizada ("Single Source of Truth") diseñado a la medida para **Changarrito Estudio Creativo**[cite: 3, 21, 214]. 
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+[cite_start]Changarrito OS resuelve la fragmentación en la gestión de clientes al actuar como repositorio único de expedientes, gestor de aprobaciones legales y validador de pagos[cite: 19, 215].
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+---
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## ✨ Características Principales ("Killer Features")
 
-## Learning Laravel
+* [cite_start]🗂️ **Expediente Digital Único:** Centralización de contratos, cotizaciones y avances multimedia por cliente[cite: 23, 226, 228].
+* [cite_start]🔒 **Información Sellada:** Sistema de aprobación legal con *timestamp* inmutable[cite: 113, 114]. [cite_start]Una vez que el cliente aprueba un documento, este se bloquea (Solo Lectura) para evitar modificaciones y mantener un historial confiable[cite: 60, 61, 115].
+* [cite_start]👁️ **Portal de Cliente y Visor Integrado:** Acceso seguro donde los clientes pueden revisar PDFs, imágenes y videos directamente en el navegador sin descargas obligatorias[cite: 123, 232, 234].
+* [cite_start]💸 **Cobranza Integrada (CoDi):** Generación de códigos QR dinámicos para facilitar la recepción de pagos de forma rápida y sin captura manual de datos[cite: 141, 146, 238].
+* [cite_start]🤖 **Automatización y Notificaciones:** *Cron jobs* encargados de enviar recordatorios por correo sobre avances, aprobaciones pendientes y fechas de vencimiento[cite: 157, 164, 240].
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## 🛠️ Stack Tecnológico
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+[cite_start]La plataforma está construida utilizando el **TALL Stack** para garantizar seguridad, escalabilidad e interactividad dinámica[cite: 35, 46, 47].
 
-## Laravel Sponsors
+* [cite_start]**Backend / Core:** Laravel 10 u 11 (Framework PHP) [cite: 217]
+* [cite_start]**Panel Administrativo (Backoffice):** FilamentPHP [cite: 218]
+* [cite_start]**Base de Datos:** MySQL o MariaDB [cite: 219]
+* [cite_start]**Frontend Cliente:** Blade + TailwindCSS / Livewire [cite: 220]
+* [cite_start]**Almacenamiento:** Amazon S3, DigitalOcean Spaces o Local [cite: 221]
+* [cite_start]**Roles y Permisos:** Spatie Permission [cite: 241]
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+---
 
-### Premium Partners
+## 🗺️ Roadmap del Proyecto
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+[cite_start]El desarrollo está estructurado en 5 fases lógicas para asegurar la integridad de los datos antes de abrir el portal al cliente final[cite: 188]:
 
-## Contributing
+1. [cite_start]**Fase 1: Core** ⚙️ - Configuración de Laravel, Base de Datos y Autenticación[cite: 179].
+2. [cite_start]**Fase 2: Gestión** 📁 - CRUD de Expedientes y lógica de carga de archivos (AWS S3)[cite: 172, 181].
+3. [cite_start]**Fase 3: Portal & Visor** 💻 - Interfaz del cliente, *Dashboards* y visualizadores nativos[cite: 183].
+4. [cite_start]**Fase 4: Lógica de Negocio** ⚖️ - Sistema de aprobaciones, sellado de documentos y envío de notificaciones automáticas[cite: 185].
+5. [cite_start]**Fase 5: Finanzas** 💰 - Integración de pagos y generación de QR CoDi[cite: 187].
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+---
 
-## Code of Conduct
+## 🛡️ Seguridad y Aislamiento de Datos
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+La seguridad de los activos de Changarrito Estudio Creativo es prioridad:
+* [cite_start]**Tenant Isolation Lógico:** Uso de *Laravel Policies* para asegurar que un cliente jamás pueda ver la información de otro[cite: 168, 169].
+* [cite_start]**URLs Firmadas:** Los archivos sensibles se sirven únicamente mediante enlaces temporales firmados[cite: 173].
+* [cite_start]**Protecciones Nativas:** Defensas activas contra CSRF y XSS[cite: 241].
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## 🚀 Instalación Local (Desarrollo)
 
-## License
+*(Instrucciones estándar para el equipo de desarrollo)*
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-"# changarrOS" 
+```bash
+# 1. Clonar el repositorio
+git clone [https://github.com/tu-usuario/changarrito-os.git](https://github.com/tu-usuario/changarrito-os.git)
+
+# 2. Instalar dependencias de PHP
+composer install
+
+# 3. Instalar dependencias de Node
+npm install && npm run build
+
+# 4. Configurar el entorno
+cp .env.example .env
+php artisan key:generate
+
+# 5. Ejecutar migraciones y seeders
+php artisan migrate --seed
+
+# 6. Levantar el servidor
+php artisan serve
